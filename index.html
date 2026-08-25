@@ -6,6 +6,9 @@
 
     <title>Vedika Phatak | AI & Backend Developer</title>
 
+    <meta name="description"
+          content="Vedika Phatak is an AI and Backend Developer passionate about solving real-world problems with AI, LLMs and backend technologies.">
+
     <style>
         * {
             margin: 0;
@@ -18,175 +21,474 @@
         }
 
         body {
-            font-family: Arial, sans-serif;
-            background: #0f172a;
-            color: #e2e8f0;
-            line-height: 1.6;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f8fafc;
+            color: #172033;
+            line-height: 1.7;
         }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* ================= NAVBAR ================= */
 
         nav {
             position: sticky;
             top: 0;
-            z-index: 100;
-            background: #111827;
+            z-index: 1000;
+
+            background: rgba(248, 250, 252, 0.92);
+            backdrop-filter: blur(12px);
+
+            border-bottom: 1px solid #e2e8f0;
+
             padding: 18px 8%;
+
             display: flex;
             justify-content: space-between;
             align-items: center;
-            border-bottom: 1px solid #334155;
         }
 
         nav h2 {
-            color: #38bdf8;
+            color: #2563eb;
+            font-size: 22px;
+            letter-spacing: -0.5px;
+        }
+
+        nav div {
+            display: flex;
+            align-items: center;
+            gap: 26px;
         }
 
         nav a {
-            color: #e2e8f0;
-            text-decoration: none;
-            margin-left: 20px;
+            color: #475569;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.2s ease;
         }
 
         nav a:hover {
-            color: #38bdf8;
+            color: #2563eb;
         }
 
+        /* ================= HERO ================= */
+
         .hero {
-            min-height: 90vh;
+            min-height: 88vh;
+
             display: flex;
             flex-direction: column;
             justify-content: center;
-            padding: 80px 8%;
-            background: linear-gradient(135deg, #0f172a, #172554);
+
+            padding: 90px 8%;
+
+            background:
+                radial-gradient(
+                    circle at 80% 20%,
+                    rgba(147, 197, 253, 0.35),
+                    transparent 30%
+                ),
+                linear-gradient(
+                    135deg,
+                    #f8fafc,
+                    #eff6ff
+                );
         }
 
-        .hero p:first-child {
-            color: #38bdf8;
-            font-weight: bold;
-            font-size: 18px;
+        .hero-tag {
+            color: #2563eb;
+            font-weight: 700;
+            font-size: 15px;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
         }
 
         .hero h1 {
-            font-size: 60px;
-            margin: 10px 0;
-        }
-
-        .hero h2 {
-            font-size: 28px;
-            color: #94a3b8;
-            margin-bottom: 20px;
-        }
-
-        .hero p {
-            max-width: 700px;
-            color: #cbd5e1;
-            font-size: 18px;
-        }
-
-        .buttons {
-            margin-top: 30px;
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 12px 22px;
-            margin-right: 10px;
-            margin-bottom: 10px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: bold;
-            background: #38bdf8;
+            font-size: clamp(48px, 8vw, 82px);
+            line-height: 1.05;
+            letter-spacing: -3px;
             color: #0f172a;
-        }
-
-        .btn:hover {
-            opacity: 0.85;
-        }
-
-        section {
-            padding: 80px 8%;
-        }
-
-        section h2 {
-            font-size: 36px;
-            margin-bottom: 25px;
-            color: #38bdf8;
-        }
-
-        .about {
-            max-width: 850px;
-        }
-
-        .projects {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 25px;
-        }
-
-        .card {
-            background: #1e293b;
-            padding: 25px;
-            border-radius: 12px;
-            border: 1px solid #334155;
-        }
-
-        .card h3 {
-            color: #f8fafc;
-            margin-bottom: 10px;
-        }
-
-        .card p {
-            color: #cbd5e1;
             margin-bottom: 15px;
         }
 
-        .card a {
-            color: #38bdf8;
-            text-decoration: none;
-            font-weight: bold;
+        .hero h2 {
+            font-size: clamp(24px, 4vw, 34px);
+            color: #475569;
+            margin-bottom: 22px;
+            font-weight: 600;
         }
 
-        .skills {
+        .hero-description {
+            max-width: 720px;
+            color: #64748b;
+            font-size: 18px;
+        }
+
+        .highlight {
+            color: #2563eb;
+            font-weight: 700;
+        }
+
+        /* ================= BUTTONS ================= */
+
+        .buttons {
+            margin-top: 32px;
             display: flex;
             flex-wrap: wrap;
             gap: 12px;
         }
 
-        .skill {
-            background: #1e293b;
-            border: 1px solid #334155;
-            padding: 10px 16px;
-            border-radius: 20px;
+        .btn {
+            display: inline-block;
+
+            padding: 12px 20px;
+
+            border-radius: 8px;
+
+            font-size: 14px;
+            font-weight: 700;
+
+            background: #2563eb;
+            color: white;
+
+            border: 1px solid #2563eb;
+
+            transition: all 0.25s ease;
         }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            background: #1d4ed8;
+            box-shadow: 0 8px 20px rgba(37, 99, 235, 0.18);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: #2563eb;
+        }
+
+        .btn-outline:hover {
+            background: #eff6ff;
+        }
+
+        /* ================= COMMON SECTION ================= */
+
+        section {
+            padding: 90px 8%;
+        }
+
+        section h2 {
+            font-size: 34px;
+            color: #0f172a;
+            margin-bottom: 28px;
+            letter-spacing: -1px;
+        }
+
+        .section-label {
+            color: #2563eb;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 8px;
+        }
+
+        /* ================= ABOUT ================= */
+
+        .about-container {
+            max-width: 850px;
+        }
+
+        .about-container p {
+            color: #64748b;
+            font-size: 17px;
+            margin-bottom: 16px;
+        }
+
+        .education {
+            margin-top: 28px;
+
+            padding: 22px;
+
+            background: white;
+
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+        }
+
+        .education strong {
+            color: #0f172a;
+        }
+
+        .education span {
+            color: #64748b;
+        }
+
+        /* ================= FEATURED PROJECT ================= */
+
+        .featured {
+            background: #eff6ff;
+        }
+
+        .featured-card {
+            background: white;
+
+            border: 1px solid #dbeafe;
+            border-radius: 18px;
+
+            padding: 35px;
+
+            max-width: 1050px;
+
+            box-shadow: 0 15px 40px rgba(15, 23, 42, 0.06);
+        }
+
+        .featured-card h3 {
+            font-size: 30px;
+            color: #0f172a;
+            margin-bottom: 12px;
+        }
+
+        .featured-card p {
+            color: #64748b;
+            font-size: 17px;
+            max-width: 850px;
+        }
+
+        .project-badge {
+            display: inline-block;
+
+            background: #dbeafe;
+            color: #1d4ed8;
+
+            padding: 6px 12px;
+            border-radius: 20px;
+
+            font-size: 12px;
+            font-weight: 700;
+
+            margin-bottom: 16px;
+        }
+
+        .project-points {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+
+            margin-top: 25px;
+        }
+
+        .project-point {
+            padding: 18px;
+
+            background: #f8fafc;
+
+            border-radius: 10px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .project-point strong {
+            display: block;
+            color: #0f172a;
+            margin-bottom: 5px;
+        }
+
+        .project-point span {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        /* ================= PROJECTS ================= */
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+
+            padding: 28px;
+
+            border-radius: 14px;
+
+            border: 1px solid #e2e8f0;
+
+            transition: all 0.25s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+            border-color: #bfdbfe;
+        }
+
+        .card h3 {
+            color: #0f172a;
+            margin-bottom: 10px;
+            font-size: 21px;
+        }
+
+        .card p {
+            color: #64748b;
+            margin-bottom: 18px;
+            font-size: 15px;
+        }
+
+        .card a {
+            color: #2563eb;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        /* ================= SKILLS ================= */
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            max-width: 900px;
+        }
+
+        .skill {
+            background: white;
+
+            color: #334155;
+
+            border: 1px solid #dbe3ec;
+
+            padding: 10px 16px;
+
+            border-radius: 20px;
+
+            font-size: 14px;
+            font-weight: 600;
+
+            transition: 0.2s ease;
+        }
+
+        .skill:hover {
+            border-color: #93c5fd;
+            color: #2563eb;
+            background: #eff6ff;
+        }
+
+        /* ================= WHY VEDIKA ================= */
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .why-card {
+            background: white;
+
+            padding: 28px;
+
+            border-radius: 14px;
+
+            border: 1px solid #e2e8f0;
+        }
+
+        .why-card .icon {
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .why-card h3 {
+            color: #0f172a;
+            margin-bottom: 8px;
+        }
+
+        .why-card p {
+            color: #64748b;
+            font-size: 15px;
+        }
+
+        /* ================= CONTACT ================= */
 
         .contact {
             text-align: center;
-            background: #111827;
+            background: #eff6ff;
         }
+
+        .contact p {
+            max-width: 650px;
+            margin: auto;
+            color: #64748b;
+            font-size: 17px;
+        }
+
+        .contact .buttons {
+            justify-content: center;
+        }
+
+        /* ================= FOOTER ================= */
 
         footer {
             text-align: center;
-            padding: 25px;
-            background: #020617;
+            padding: 28px;
+
+            background: #ffffff;
+
+            border-top: 1px solid #e2e8f0;
+
             color: #94a3b8;
+
+            font-size: 14px;
         }
 
-        @media (max-width: 700px) {
-            .hero h1 {
-                font-size: 42px;
-            }
+        /* ================= MOBILE ================= */
 
-            .hero h2 {
-                font-size: 22px;
-            }
+        @media (max-width: 700px) {
 
             nav {
                 flex-direction: column;
-                gap: 10px;
+                gap: 12px;
+                padding: 15px 5%;
+            }
+
+            nav div {
+                gap: 12px;
+                flex-wrap: wrap;
+                justify-content: center;
             }
 
             nav a {
-                margin-left: 8px;
-                margin-right: 8px;
+                font-size: 12px;
+            }
+
+            .hero {
+                min-height: 82vh;
+                padding: 70px 6%;
+            }
+
+            .hero h1 {
+                letter-spacing: -2px;
+            }
+
+            section {
+                padding: 65px 6%;
+            }
+
+            .project-points {
+                grid-template-columns: 1fr;
+            }
+
+            .why-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .featured-card {
+                padding: 25px;
+            }
+
+            .featured-card h3 {
+                font-size: 25px;
             }
         }
     </style>
@@ -194,49 +496,57 @@
 
 <body>
 
+    <!-- ================= NAVBAR ================= -->
+
     <nav>
-        <h2>Vedika</h2>
+
+        <h2>Vedika.</h2>
 
         <div>
             <a href="#about">About</a>
+            <a href="#featured">Featured</a>
             <a href="#projects">Projects</a>
             <a href="#skills">Skills</a>
             <a href="#contact">Contact</a>
         </div>
+
     </nav>
+
+
+    <!-- ================= HERO ================= -->
 
     <header class="hero">
 
-        <p>HELLO, I'M</p>
+        <p class="hero-tag">HELLO, I'M VEDIKA 👋</p>
 
         <h1>Vedika Phatak</h1>
 
         <h2>AI & Backend Developer</h2>
 
-        <p>
+        <p class="hero-description">
+            I love <span class="highlight">solving real-world problems with AI</span>.
             I build practical AI-powered applications, backend APIs,
-            and technology projects that solve real-world problems.
-            I am currently developing my skills in AI, machine learning,
-            backend development, and software engineering.
+            and technology solutions while continuously learning,
+            experimenting, and turning ideas into working products.
         </p>
 
         <div class="buttons">
 
             <a class="btn"
-               href="https://github.com/vedikaphatak"
-               target="_blank">
-                GitHub
+               href="#featured">
+                Explore My Work
             </a>
 
-            <a class="btn"
+            <a class="btn btn-outline"
                href="https://www.linkedin.com/in/vedika-phatak-42b63837b"
                target="_blank">
                 LinkedIn
             </a>
 
-            <a class="btn"
-               href="#contact">
-                Contact Me
+            <a class="btn btn-outline"
+               href="https://github.com/vedikaphatak"
+               target="_blank">
+                GitHub
             </a>
 
         </div>
@@ -244,33 +554,116 @@
     </header>
 
 
+    <!-- ================= ABOUT ================= -->
+
     <section id="about">
 
-        <h2>About Me</h2>
+        <p class="section-label">ABOUT ME</p>
 
-        <div class="about">
+        <h2>Building. Learning. Solving.</h2>
 
-            <p>
-                I am a third-year student interested in artificial intelligence,
-                machine learning, backend development, and modern web technologies.
-            </p>
-
-            <br>
+        <div class="about-container">
 
             <p>
-                I enjoy learning by building projects. My recent work includes
-                FastAPI backend applications, authentication APIs, AI-based
-                concepts, and FoodNexus AI, a food-safety intelligence platform.
+                I am a third-year Electronics & Telecommunication Engineering
+                student passionate about Artificial Intelligence, backend
+                development, and emerging technologies.
             </p>
+
+            <p>
+                I enjoy learning by building real projects and solving
+                meaningful problems. My goal is to grow as an
+                <strong>AI + Backend Developer</strong> and create technology
+                that is practical, useful, and impactful.
+            </p>
+
+            <div class="education">
+
+                <strong>🎓 Bharati Vidyapeeth College of Engineering for Women, Pune</strong>
+
+                <br>
+
+                <span>
+                    Electronics & Telecommunication Engineering · Third Year
+                </span>
+
+            </div>
 
         </div>
 
     </section>
 
 
+    <!-- ================= FEATURED PROJECT ================= -->
+
+    <section id="featured" class="featured">
+
+        <p class="section-label">FEATURED PROJECT</p>
+
+        <h2>Something I'm Proud Of</h2>
+
+        <div class="featured-card">
+
+            <span class="project-badge">
+                AI · Food Safety · Real-World Problem
+            </span>
+
+            <h3>FoodNexus AI</h3>
+
+            <p>
+                FoodNexus AI is an AI-assisted food-safety risk intelligence
+                platform designed to connect <strong>consumers, food businesses,
+                and food-safety authorities</strong>.
+            </p>
+
+            <p style="margin-top: 15px;">
+                I contributed across the project, turning the idea into a
+                complete product concept focused on collecting food-safety
+                signals, identifying repeated patterns, and helping different
+                stakeholders take preventive action.
+            </p>
+
+            <div class="project-points">
+
+                <div class="project-point">
+                    <strong>👥 Consumers</strong>
+                    <span>Report food-safety concerns and observations.</span>
+                </div>
+
+                <div class="project-point">
+                    <strong>🏪 Food Businesses</strong>
+                    <span>Understand recurring issues and improve practices.</span>
+                </div>
+
+                <div class="project-point">
+                    <strong>🏛 Authorities</strong>
+                    <span>Identify patterns and prioritize preventive action.</span>
+                </div>
+
+            </div>
+
+            <div class="buttons">
+
+                <a class="btn"
+                   href="https://foodnexus.netlify.app"
+                   target="_blank">
+                    View FoodNexus AI →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= OTHER PROJECTS ================= -->
+
     <section id="projects">
 
-        <h2>Projects</h2>
+        <p class="section-label">PROJECTS</p>
+
+        <h2>Things I've Built</h2>
 
         <div class="projects">
 
@@ -280,7 +673,8 @@
 
                 <p>
                     A CRUD REST API built with FastAPI and SQLite.
-                    Includes task creation, updating, deletion and retrieval.
+                    Includes task creation, retrieval, updating,
+                    deletion, Swagger documentation, and database persistence.
                 </p>
 
                 <a href="https://github.com/vedikaphatak/todo-api"
@@ -296,8 +690,9 @@
                 <h3>Auth API</h3>
 
                 <p>
-                    Backend authentication project focused on login,
-                    protected routes and API security concepts.
+                    A backend authentication project focused on login,
+                    protected routes, authentication flow, and API
+                    security concepts.
                 </p>
 
                 <a href="https://github.com/vedikaphatak/auth-login-protect-api"
@@ -307,20 +702,90 @@
 
             </div>
 
+        </div>
 
-            <div class="card">
+    </section>
 
-                <h3>FoodNexus AI</h3>
+
+    <!-- ================= SKILLS ================= -->
+
+    <section id="skills">
+
+        <p class="section-label">TECHNICAL SKILLS</p>
+
+        <h2>What I Work With</h2>
+
+        <div class="skills">
+
+            <span class="skill">Python</span>
+            <span class="skill">Java</span>
+            <span class="skill">AI / ML</span>
+            <span class="skill">LLMs</span>
+            <span class="skill">Prompt Engineering</span>
+            <span class="skill">FastAPI</span>
+            <span class="skill">REST APIs</span>
+            <span class="skill">SQLite</span>
+            <span class="skill">SQL</span>
+            <span class="skill">OOP</span>
+            <span class="skill">DSA</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">Git</span>
+            <span class="skill">GitHub</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= WHY VEDIKA ================= -->
+
+    <section>
+
+        <p class="section-label">WHY VEDIKA?</p>
+
+        <h2>Curious by Nature. Driven by Problems.</h2>
+
+        <div class="why-grid">
+
+            <div class="why-card">
+
+                <div class="icon">🧠</div>
+
+                <h3>Adaptable Learner</h3>
 
                 <p>
-                    An AI-assisted food-safety risk intelligence platform
-                    connecting consumers, food businesses and authorities.
+                    I enjoy learning new technologies and adapting
+                    quickly when solving unfamiliar problems.
                 </p>
 
-                <a href="https://foodnexus.netlify.app"
-                   target="_blank">
-                    Visit Project →
-                </a>
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="icon">💡</div>
+
+                <h3>Problem Solver</h3>
+
+                <p>
+                    I like understanding real-world problems and
+                    finding practical technology-driven solutions.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="icon">🚀</div>
+
+                <h3>Innovation Driven</h3>
+
+                <p>
+                    I enjoy experimenting with AI and emerging
+                    technologies to turn ideas into useful products.
+                </p>
 
             </div>
 
@@ -329,57 +794,25 @@
     </section>
 
 
-    <section id="skills">
-
-        <h2>Skills</h2>
-
-        <div class="skills">
-
-            <span class="skill">Python</span>
-            <span class="skill">FastAPI</span>
-            <span class="skill">REST APIs</span>
-            <span class="skill">SQLite</span>
-            <span class="skill">Java</span>
-            <span class="skill">DSA</span>
-            <span class="skill">OOP</span>
-            <span class="skill">HTML</span>
-            <span class="skill">CSS</span>
-            <span class="skill">Git</span>
-            <span class="skill">GitHub</span>
-            <span class="skill">AI / ML</span>
-            <span class="skill">Prompt Engineering</span>
-
-        </div>
-
-    </section>
-
-
-    <section>
-
-        <h2>Future Work</h2>
-
-        <p>
-            This section will be updated with future AI projects,
-            technical posts, internship work, and my FlyRank capstone.
-        </p>
-
-    </section>
-
+    <!-- ================= CONTACT ================= -->
 
     <section id="contact" class="contact">
 
-        <h2>Let's Connect</h2>
+        <p class="section-label">LET'S CONNECT</p>
+
+        <h2>Have an idea? Let's build something.</h2>
 
         <p>
-            Interested in technology, AI, backend development,
-            or collaboration? Feel free to connect with me.
+            I'm open to internships, opportunities, collaborations,
+            interesting projects, and conversations around AI,
+            backend development, and technology.
         </p>
 
         <div class="buttons">
 
             <a class="btn"
                href="mailto:vedikaphatak50@gmail.com">
-                Email Me
+                ✉ Email Me
             </a>
 
             <a class="btn"
@@ -394,14 +827,24 @@
                 GitHub
             </a>
 
+            <a class="btn"
+               href="https://calendly.com/vedikaphatak50/30min"
+               target="_blank">
+                📅 Book a 30-Min Meeting
+            </a>
+
         </div>
 
     </section>
 
 
+    <!-- ================= FOOTER ================= -->
+
     <footer>
 
-        <p>© 2026 Vedika Phatak. Built with HTML & CSS.</p>
+        <p>
+            © 2026 Vedika Phatak · Built with HTML & CSS
+        </p>
 
     </footer>
 
