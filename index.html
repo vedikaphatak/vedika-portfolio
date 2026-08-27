@@ -416,15 +416,75 @@
             background: #eff6ff;
         }
 
-        .contact p {
+        .contact > p {
             max-width: 650px;
-            margin: auto;
+            margin-left: auto;
+            margin-right: auto;
             color: #64748b;
             font-size: 17px;
         }
 
-        .contact .buttons {
+        .contact-form {
+            max-width: 650px;
+            margin: 35px auto 0;
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            border: 1px solid #dbeafe;
+            box-shadow: 0 15px 40px rgba(15, 23, 42, 0.06);
+            text-align: left;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 7px;
+            color: #0f172a;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            color: #172033;
+            background: #f8fafc;
+            outline: none;
+            transition: 0.2s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: #2563eb;
+            background: white;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+        }
+
+        .form-group textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+        .contact-form .submit-btn {
+            width: 100%;
+            cursor: pointer;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .contact-links {
+            margin-top: 30px;
+            display: flex;
             justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
         }
 
         /* ================= FOOTER ================= */
@@ -489,6 +549,10 @@
 
             .featured-card h3 {
                 font-size: 25px;
+            }
+
+            .contact-form {
+                padding: 22px;
             }
         }
     </style>
@@ -808,26 +872,81 @@
             backend development, and technology.
         </p>
 
-        <div class="buttons">
 
-            <a class="btn"
+        <!-- NETLIFY CONTACT FORM -->
+        <form
+            name="contact"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            class="contact-form">
+
+            <input type="hidden" name="form-name" value="contact">
+
+            <p style="display:none;">
+                <label>
+                    Don't fill this out if you're human:
+                    <input name="bot-field">
+                </label>
+            </p>
+
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your name"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="your@email.com"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Write your message here..."
+                    required></textarea>
+            </div>
+
+            <button type="submit" class="btn submit-btn">
+                Send Message →
+            </button>
+
+        </form>
+
+
+        <!-- EXISTING CONTACT LINKS -->
+        <div class="contact-links">
+
+            <a class="btn btn-outline"
                href="mailto:vedikaphatak50@gmail.com">
                 ✉ Email Me
             </a>
 
-            <a class="btn"
+            <a class="btn btn-outline"
                href="https://www.linkedin.com/in/vedika-phatak-42b63837b"
                target="_blank">
                 LinkedIn
             </a>
 
-            <a class="btn"
+            <a class="btn btn-outline"
                href="https://github.com/vedikaphatak"
                target="_blank">
                 GitHub
             </a>
 
-            <a class="btn"
+            <a class="btn btn-outline"
                href="https://calendly.com/vedikaphatak50/30min"
                target="_blank">
                 📅 Book a 30-Min Meeting
