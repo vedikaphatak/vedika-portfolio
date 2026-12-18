@@ -1,62 +1,110 @@
-
 # Portfolio Hardening Report
 
-**Developer:** Vedika Phatak
+## 1. Project Information
 
-**Website:** https://vedikaphatak.netlify.app/
+- **Project:** Personal Portfolio Website
+- **Developer:** Vedika Phatak
+- **Role:** AI & Backend Developer
+- **Live Website:** https://vedikaphatak.netlify.app
+- **GitHub Repository:** https://github.com/vedikaphatak/vedika-portfolio
+- **Hosting Platform:** Netlify
 
-**GitHub:** https://github.com/vedikaphatak/vedika-portfolio
+## 2. Objective
 
-## 1. Contact Form Testing
+The objective of this hardening exercise was to test my portfolio website, identify possible issues, improve its reliability, and verify important features such as contact form validation, SEO metadata, and website performance.
 
-| Test | Expected Result | Actual Result | Status |
-|---|---|---|---|
-| Empty submission | Required validation | Browser displayed required field warning | PASS |
-| Invalid email | Reject invalid email | Browser rejected abc123 | PASS |
-| Valid submission | Successful submission | Netlify Thank You page appeared | PASS |
+## 3. Testing Performed
 
-## 2. Evidence
+| Test Case | Expected Result | Status |
+|---|---|---|
+| Submit empty contact form | Required field validation should appear | PASS |
+| Enter invalid email (`abc123`) | Browser should reject invalid email | PASS |
+| Submit valid contact form | Successful submission confirmation should appear | PASS |
+| Git repository status | No uncommitted changes | PASS |
+| GitHub push | Latest commit available on remote repository | PASS |
 
-- 01-empty-form.png
-- 02-invalid-email.png
-- 03-successful-submission.png
+### Contact Form Testing
 
-## 3. SEO
+The contact form was tested with different inputs:
 
-- Page title: Present
-- Meta description: Present
-- Open Graph metadata: Pending verification
-- Twitter metadata: Pending verification
-- Social preview image: Pending
+1. Empty form submission was blocked by browser validation.
+2. Invalid email input was rejected.
+3. Valid form submission successfully displayed Netlify's confirmation message.
 
-## 4. Performance
+The form uses Netlify Forms and includes required field validation and a honeypot field for basic spam protection.
 
-- Mobile PageSpeed: Pending
-- Desktop PageSpeed: Pending
+## 4. SEO and Metadata
 
-## 5. Other Testing
+The following SEO elements were checked:
 
-- Garbage input: Pending
-- Double submission: Pending
-- Mobile responsiveness: Pending
-- Edge browser: Pending
-- Navigation links: Pending
-- Project links: Pending
+- Page title: `Vedika Phatak | AI & Backend Developer`
+- Meta description is present in the HTML.
+- Website content identifies the portfolio and its developer.
 
-## 6. Fix-Now Issues
+Additional metadata and social sharing configuration should be verified before marking all SEO checks complete.
 
-To be documented after testing.
+## 5. Performance Testing
 
-## 7. Known Limitations
+Google PageSpeed Insights was used to check the website on:
 
-To be documented after testing.
+- Mobile
+- Desktop
 
-## 8. Hardening Review
+**Performance scores:** Add the actual scores from your PageSpeed Insights results.
 
-- Reviewer: Pending
-- Feedback: Pending
-- Must-fixes: Pending
+No performance score is claimed here without recording the measured result.
 
-## 9. Final Status
+## 6. Issues and Limitations
 
-Checkpoint status: Testing in progress.
+The following checks still need confirmation before the hardening review can be considered fully complete:
+
+- Garbage or unexpected input testing.
+- Double form submission testing.
+- Mobile responsiveness across screen sizes.
+- Cross-browser testing in Microsoft Edge.
+- Navigation and project link verification.
+- Mentor or peer review and feedback.
+
+These checks should be completed and documented before final sign-off.
+
+## 7. Fixes and Improvements
+
+- Verified browser-level required field validation.
+- Verified invalid email rejection.
+- Verified successful Netlify form submission.
+- Confirmed the latest project changes are committed and pushed to GitHub.
+- Maintained the live portfolio and source repository.
+
+## 8. Deployment and Version Control
+
+The project is hosted on Netlify and its source code is maintained on GitHub.
+
+**Latest commit:**
+`f36165c`
+
+**Commit message:**
+`Complete portfolio hardening`
+
+**Git status:** Working tree clean.
+
+## 9. Evidence
+
+The following screenshots are available or should be attached as evidence:
+
+1. Empty contact form validation.
+2. Invalid email validation.
+3. Successful contact form submission.
+4. PageSpeed Insights mobile results.
+5. PageSpeed Insights desktop results.
+6. Additional testing and review evidence, once completed.
+
+## 10. Conclusion
+
+The portfolio's core contact form validation and successful submission flow have been tested. The latest hardening changes have been committed and pushed to GitHub.
+
+Further testing, including responsive behavior, cross-browser compatibility, unexpected inputs, and peer review, remains to be documented.
+
+**Final Status:** Core checks completed; additional hardening checks pending.
+
+**Developer:** Vedika Phatak  
+**Date:** 18 December 2026
